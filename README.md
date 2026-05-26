@@ -446,19 +446,3 @@ This project significantly improves monitoring efficiency, incident response tim
 
 ---
 
-# 👨‍💻 Authors
-
-- Pratik Sarkar
-- Arkadip Kansabanik
-
-M.Sc Data Science & Artificial Intelligence
-
----
-
-# ⭐ GitHub Repository
-
-If you found this project useful, consider giving the repository a star.
-
-```bash
-⭐ Star the repository to support the project.
-```
